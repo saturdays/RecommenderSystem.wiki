@@ -4,10 +4,20 @@
 2. 模型训练服务，预估服务
 3. 召回、粗排、精排 推荐服务
 ## 召回模型
+### 热门召回
+### 长期偏好
+### 协同召回
+1. usercf, itemcf
+### 向量化
 1. word2vec
 2. https://cs.stanford.edu/~quocle/paragraph_vector.pdf
 3. GraphEmbedding
 4. FFM
+### 策略类
+1. 固定槽位
+2. 类别打散
+3. 热门加权
+4. 冷启动策略
 ## 排序目标
 1. 点击率
 2. 有效点击率
@@ -20,6 +30,8 @@
 ## 分析工具
 1. FeatureImportance
 2. 预估和直接指标alignment监控
+3. UAUC计算
+4. Doc Level的指标监控
 ## 模型结构
 1. FM
 2. FFM
