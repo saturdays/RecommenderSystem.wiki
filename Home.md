@@ -9,9 +9,9 @@
 ### 协同召回
 1. usercf, itemcf
 ### 向量化
-1. word2vec
-2. https://cs.stanford.edu/~quocle/paragraph_vector.pdf
-3. GraphEmbedding
+1. word2vec：通过调节采样参数实现召回文章的分布
+2. paragraph_vector：加入user个性化 https://cs.stanford.edu/~quocle/paragraph_vector.pdf
+3. GraphEmbedding:  随机游走序列，可替换
 4. FFM
 ### 策略类
 1. 固定槽位
